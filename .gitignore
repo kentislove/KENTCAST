@@ -1,0 +1,41 @@
+# KentCast 公開倉庫排除清單（2026-12-21 負責人確認）
+
+# 錄影與分析產出（含客戶示範資料、大型影音檔）
+recordings/
+*.mp4
+*.mkv
+*.wav
+*.srt
+*.log
+
+# 開發紀錄與內部交接文件（含客戶名稱、內網位址、本機路徑）
+conversation_logs/
+KentCast_完整開發歷程與開源交接總覽.md
+後續影片處理任務紀錄.md
+
+# 程式內含客戶示範資料的檔案
+v4_錄影與一鍵圖文字幕分析整合版/custom_terms.json
+v4_錄影與一鍵圖文字幕分析整合版/screen_recorder_v4.py
+影片分析與圖文字幕工具_v2/apply_review_and_build.py
+
+# 本機個人設定與金鑰
+**/config/settings.local.json
+**/config/custom_terms.local.json
+.env
+*.env
+
+# 設定頁截圖顯示本機路徑
+**/_ui_preview/03_*
+
+# Python 暫存
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+dist/
+build/
+
+# 使用者自己放的模型與 FFmpeg
+models/
+ffmpeg_bin/

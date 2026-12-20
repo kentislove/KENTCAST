@@ -1,0 +1,24 @@
+# KentCast — Git Ignore Rules (嚴格保護個人金鑰與錄影隱私)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+dist/
+build/
+
+# 本機個人設定與 API 金鑰（絕對禁止上傳）
+config/settings.local.json
+config/custom_terms.local.json
+*.env
+.env
+
+# 錄影與分析產出媒體檔
+recordings/
+models/
+ffmpeg_bin/
+*.mp4
+*.mkv
+*.wav
+*.log
+*.srt
